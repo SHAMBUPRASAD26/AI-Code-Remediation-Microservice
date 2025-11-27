@@ -1,0 +1,55 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Model download cache
+*.safetensors
+*.bin
+*.pt
+*.onnx
+*.gguf
+tokenizer.json
+tokenizer.model
+
+# HuggingFace downloaded artifacts
+~/.cache/huggingface/
+huggingface/
+models/
+hf_cache/
+
+# FastAPI / Uvicorn logs
+logs/
+logs.csv
+
+# VSCode settings
+.vscode/
+.code-workspace
+
+# System / OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains IDE
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*.swp
+
+# Test artifacts
+coverage/
+htmlcov/
+.cache/
+
+# Build / distribution
+dist/
+build/
+*.egg-info/
